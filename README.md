@@ -36,7 +36,7 @@ A console-based Bank Management System developed using Python. This project allo
 2. Run the Python file:
 
 ```bash
-python bank_management.py
+python bank_management_system.py
 ```
 
 ## 📌 Future Improvements
